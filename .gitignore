@@ -1,0 +1,24 @@
+# Secrets & local config
+.env
+.env.fastapi
+*.pem
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local artifacts
+db.sqlite3
+staticfiles/
+frontend.zip
+.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Private notes
+RESUME_README.md

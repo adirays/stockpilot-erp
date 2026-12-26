@@ -1,0 +1,27 @@
+# Runtime dependencies imported by Django, FastAPI, ML pipelines, and LangGraph agent
+
+# Web / API
+Django~=6.0.7
+djangorestframework~=3.17.1
+djangorestframework-simplejwt~=5.5.1
+django-cors-headers~=4.9.0
+django-filter~=26.1
+psycopg2-binary~=2.9.12
+fastapi~=0.143.0
+uvicorn[standard]~=0.54.0
+sqlalchemy~=2.1.4
+sqlparse~=0.5.5
+pydantic~=2.14.0
+httpx~=0.28.1
+python-jose[cryptography]~=3.5.0
+python-dotenv~=1.2.4
+openai>=1.0.0
+
+# Forecasting, anomaly detection, and synthetic simulator (ml/)
+numpy~=2.5.3
+pandas~=2.3.3
+scikit-learn~=1.9.1
+lightgbm~=4.7.0
+
+# Human-in-the-loop procurement agent (apps/ai_analytics/agent.py)
+langgraph~=1.2.14

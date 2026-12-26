@@ -1,0 +1,13 @@
+# Optional experimentation packages (not imported by runtime services)
+-r requirements.txt
+
+polars~=2.0.0
+statsforecast~=2.1.1
+prophet~=1.5.0
+matplotlib~=3.11.2
+mlflow~=3.17.0
+langgraph-checkpoint-postgres~=3.1.2
+psycopg[binary]~=3.3.6
+langchain-core~=1.6.8
+langchain-openai~=1.7.0
+langchain-ollama~=1.1.0
